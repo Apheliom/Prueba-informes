@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: sistema-informes
+    runtime: docker
+    plan: free
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DB_HOST
+        value: cedar.cloud.layerbase.dev
+      - key: DB_PORT
+        value: "31085"
+      - key: DB_NAME
+        value: prueba
+      - key: DB_USER
+        value: root
+      - key: DB_PASS
+        sync: false
